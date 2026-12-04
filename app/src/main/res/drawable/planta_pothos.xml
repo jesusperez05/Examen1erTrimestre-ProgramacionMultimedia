@@ -1,0 +1,35 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M48,72 C46,56 34,48 28,38 C22,28 28,18 38,20 M48,72 C52,54 64,48 70,36 C76,26 70,16 60,18"
+        android:strokeColor="@color/verde_oscuro"
+        android:strokeWidth="2.5" />
+
+    <path
+        android:fillColor="@color/verde_claro"
+        android:pathData="M38,20 C33,12 21,14 21,24 C21,34 33,40 38,44 C43,40 55,34 55,24 C55,14 43,12 38,20 Z" />
+    <path
+        android:fillColor="@color/verde_primario"
+        android:pathData="M60,18 C55,10 43,12 43,22 C43,32 55,38 60,42 C65,38 77,32 77,22 C77,12 65,10 60,18 Z" />
+    <path
+        android:fillColor="@color/verde_oscuro"
+        android:pathData="M28,40 C24,34 14,35 14,43 C14,51 24,56 28,60 C32,56 42,51 42,43 C42,35 32,34 28,40 Z" />
+    <path
+        android:fillColor="@color/verde_claro"
+        android:pathData="M70,36 C66,30 56,31 56,39 C56,47 66,52 70,56 C74,52 84,47 84,39 C84,31 74,30 70,36 Z" />
+    <path
+        android:fillColor="@color/verde_primario"
+        android:pathData="M48,54 C44,48 34,49 34,57 C34,65 44,70 48,74 C52,70 62,65 62,57 C62,49 52,48 48,54 Z" />
+
+    <path
+        android:fillColor="@color/marron_oscuro"
+        android:pathData="M29,72 L67,72 L67,78 L29,78 Z" />
+    <path
+        android:fillColor="@color/marron"
+        android:pathData="M32,78 L64,78 L60,92 L36,92 Z" />
+</vector>

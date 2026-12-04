@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="verde_primario">#FF2E7D32</color>
+    <color name="verde_claro">#FF66BB6A</color>
+    <color name="verde_oscuro">#FF1B5E20</color>
+    <color name="menu_fondo">#FF2E7D32</color>
+    <color name="fondo">#FFF3F7F2</color>
+    <color name="tarjeta">#FFFFFFFF</color>
+    <color name="borde">#FFDCE6DA</color>
+    <color name="texto_primario">#FF1B2B1C</color>
+    <color name="texto_secundario">#FF5A6B5C</color>
+    <color name="exito_fondo">#FFE3F4E6</color>
+    <color name="exito_texto">#FF1B5E20</color>
+    <color name="aviso_fondo">#FFFFF1E3</color>
+    <color name="aviso_texto">#FFB45309</color>
+    <color name="marron">#FF8D6E63</color>
+    <color name="marron_oscuro">#FF6D4C41</color>
+</resources>

@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">GreenTrack</string>
+    <string name="detalles_de_planta">Detalles de la planta</string>
+    <string name="nueva_planta">Nueva planta</string>
+    <string name="nombre">Nombre</string>
+    <string name="ubicacion">Ubicación</string>
+    <string name="notas">Notas</string>
+    <string name="fecha_ultimo_riego">Fecha último riego</string>
+    <string name="ultimo_riego">Último riego: %1$s · %2$s</string>
+    <string name="hora_ultimo_riego">Hora último riego</string>
+    <string name="seleccionar_imagen">Seleccionar imagen</string>
+    <string name="guardar">Guardar</string>
+    <string name="campos_obligatorios">Completa los campos obligatorios</string>
+    <string name="saludable">Saludable</string>
+    <string name="necesita_atencion">Necesita atención</string>
+    <string name="estado_salud">Estado de salud</string>
+    <string name="marcar_necesita_atencion">Marcar como necesita atención</string>
+    <string name="marcar_saludable">Marcar como saludable</string>
+    <string name="guardar_cambios">Guardar cambios</string>
+    <string name="pulsar_guardar_cambios">Pulsar Guardar cambios para aplicar el estado.</string>
+    <string name="seleccionar_fecha">Seleccionar fecha</string>
+    <string name="seleccionar_hora">Seleccionar hora</string>
+    <string name="fecha">Fecha: %1$s</string>
+    <string name="hora">Hora: %1$s</string>
+</resources>
